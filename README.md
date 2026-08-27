@@ -192,10 +192,9 @@ Project Link: [Repository](https://github.com/MK-DlR/members-only) & [Live Demo]
 
 - [The Odin Project](https://www.theodinproject.com/dashboard)
 - [Font Awesome](https://fontawesome.com/)
-- [ICON_NAME Icon](icon_url) by [Icons8](https://icons8.com/)
+- [Lock Icon](https://icons8.com/icon/43671/padlock) by [Icons8](https://icons8.com/)
 - [Favicon Converter](https://favicon.io/favicon-converter/)
 - [Othneil Drew's Best README Template](https://github.com/othneildrew/Best-README-Template)
-- []()
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
