@@ -98,6 +98,7 @@ To get a local copy up and running, follow these steps.
 1. Clone the repo
    ```sh
    git clone https://github.com/MK-DlR/members-only.git
+   cd members-only
    ```
 2. Install NPM packages
    ```sh
