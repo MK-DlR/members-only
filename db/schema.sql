@@ -35,8 +35,6 @@ CREATE TABLE public.messages (
 );
 
 
-ALTER TABLE public.messages OWNER TO milkteapuppy;
-
 --
 -- Name: messages_id_seq; Type: SEQUENCE; Schema: public; Owner: milkteapuppy
 --
@@ -49,8 +47,6 @@ CREATE SEQUENCE public.messages_id_seq
     NO MAXVALUE
     CACHE 1;
 
-
-ALTER TABLE public.messages_id_seq OWNER TO milkteapuppy;
 
 --
 -- Name: messages_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: milkteapuppy
@@ -74,8 +70,6 @@ CREATE TABLE public.users (
 );
 
 
-ALTER TABLE public.users OWNER TO milkteapuppy;
-
 --
 -- Name: users_id_seq; Type: SEQUENCE; Schema: public; Owner: milkteapuppy
 --
@@ -88,8 +82,6 @@ CREATE SEQUENCE public.users_id_seq
     NO MAXVALUE
     CACHE 1;
 
-
-ALTER TABLE public.users_id_seq OWNER TO milkteapuppy;
 
 --
 -- Name: users_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: milkteapuppy
