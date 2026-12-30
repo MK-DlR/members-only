@@ -91,6 +91,7 @@ To get a local copy up and running, follow these steps.
 - Node.js (recommended v22+)
 - npm
 - [Neon](https://neon.tech) account (free tier works)
+- [psql](https://www.postgresql.org/download/) (PostgreSQL's command-line tool, used to set up the database)
 
 ### Installation
 
