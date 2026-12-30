@@ -72,8 +72,8 @@
 
 ### Built With
 
-- [![Express]][Express-url]
 - [![EJS]][EJS-url]
+- [![Express]][Express-url]
 - [![Javascript][Javascript]][Javascript-url]
 - [![Node.js]][Node-url]
 - [![Postgres]][Postgres-url]
