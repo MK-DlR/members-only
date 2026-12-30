@@ -104,22 +104,29 @@ To get a local copy up and running, follow these steps.
    ```sh
    npm install
    ```
-3. Set up environment variables
+3. Create a Neon database
+   1. Sign up for a free account at https://neon.tech
+   2. Create a new project
+   3. Open the project dashboard and copy the PostgreSQL connection string
+   4. The connection string should look similar to:
+      ```text
+      postgresql://username:password@host/database?sslmode=require
+      ```
+4. Set up environment variables
    ```sh
    cp .env.example .env
    ```
-   Open `.env` and fill in your `DATABASE_URL`, `SESSION_SECRET`, `MEMBERSHIP_CODE`, and `ADMIN_CODE`.
-4. Set up the database<br />
-   Run the schema file against your Neon database:
+   Open `.env` and fill in your `DATABASE_URL` (from Neon), `SESSION_SECRET`, `MEMBERSHIP_CODE`, and `ADMIN_CODE`.
+5. Set up the database<br />
+   Run the following command, replacing `your_database_url` with your Neon connection string:
    ```sh
    psql your_database_url < db/schema.sql
    ```
-   Replace `your_database_url` with your actual Neon connection string.
-5. Start the application
+6. Start the application
    ```sh
    node app.js
    ```
-6. Open the app at `http://localhost:3000`
+7. Open the app at `http://localhost:3000`
 
 ### Notes
 
