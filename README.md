@@ -100,7 +100,7 @@ To get a local copy up and running, follow these steps.
    git clone https://github.com/MK-DlR/members-only.git
    cd members-only
    ```
-2. Install NPM packages
+2. Install dependencies
    ```sh
    npm install
    ```
@@ -109,7 +109,7 @@ To get a local copy up and running, follow these steps.
    cp .env.example .env
    ```
    Open `.env` and fill in your `DATABASE_URL`, `SESSION_SECRET`, `MEMBERSHIP_CODE`, and `ADMIN_CODE`.
-4. Set up the database
+4. Set up the database<br />
    Run the schema file against your Neon database:
    ```sh
    psql your_database_url < db/schema.sql
