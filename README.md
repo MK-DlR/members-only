@@ -4,7 +4,6 @@
 [![Forks][forks-shield]][forks-url]
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
-[![project_license][license-shield]][license-url]
 [![LinkedIn][linkedin-shield]][linkedin-url]
 
 <!-- PROJECT LOGO -->
@@ -219,8 +218,6 @@ Project Link: [Repository](https://github.com/MK-DlR/members-only) & [Live Demo]
 [stars-url]: https://github.com/MK-DlR/members-only/stargazers
 [issues-shield]: https://img.shields.io/github/issues/MK-DlR/members-only.svg?style=for-the-badge
 [issues-url]: https://github.com/MK-DlR/members-only/issues
-[license-shield]: https://img.shields.io/github/license/MK-DlR/members-only.svg?style=for-the-badge
-[license-url]: https://github.com/MK-DlR/members-only/blob/main/LICENSE.txt
 [linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=for-the-badge&logo=linkedin&colorB=555
 [linkedin-url]: https://linkedin.com/in/adrien-newman
 [product-screenshot]: images/screenshot.png
